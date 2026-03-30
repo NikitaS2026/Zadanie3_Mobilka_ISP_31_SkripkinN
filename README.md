@@ -1,0 +1,1 @@
+# Zadanie3_Mobilka_ISP_31_SkripkinN
